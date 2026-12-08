@@ -14,4 +14,6 @@ featured: true
 draft: false
 ---
 
+![Punkty Wuhu 11.27 w akupunkturze Mistrza Tunga](/Wuhu-11.27-akupunktura-Tunga.jpg)
+
 Treść pierwszego artykułu po polsku.
